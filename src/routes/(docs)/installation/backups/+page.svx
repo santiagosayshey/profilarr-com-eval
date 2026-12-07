@@ -64,7 +64,7 @@ To restore an archive, click its **Restore** button. Profilarr applies the archi
 
 Restoring replaces all of Profilarr's data with the archive, and you can't undo it once Profilarr restarts. Profilarr doesn't back up your current data first, so click **Create Backup** before you restore if you might want it back. Archives from older versions of Profilarr restore too, and Profilarr upgrades them as it starts.
 
-**Upload Backup** adds an archive from another Profilarr instance to the list so you can restore it here. It accepts `.tar.gz` files up to 1 GB.
+**Upload Backup** adds an archive from another Profilarr instance to the list so you can restore it here. It accepts `.tar.gz` files up to 2 GB.
 
 <Callout type="info">
 
