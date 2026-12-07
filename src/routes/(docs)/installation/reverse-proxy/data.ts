@@ -47,8 +47,8 @@ export const requirements: Requirement[] = [
 		without: "Job progress doesn't update while a job runs."
 	},
 	{
-		requirement: 'Accept uploads up to 1 GB, and give them time to finish',
-		why: 'You can upload backups of up to 1 GB.',
+		requirement: 'Accept uploads up to 2 GB, and give them time to finish',
+		why: 'You can upload backups of up to 2 GB.',
 		without: 'Backup uploads fail with "Failed to upload backup".'
 	}
 ];
